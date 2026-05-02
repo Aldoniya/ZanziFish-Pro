@@ -1,0 +1,8 @@
+{
+  "name": "ZP Fish Explorer",
+  "description": "A powerful fishing site determination platform for Zanzibar and Pemba with real-time maps, weather predictions, and admin management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

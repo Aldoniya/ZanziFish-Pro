@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-marine-950: #083344; /* cyan-950 */
+  --color-marine-900: #164e63; /* cyan-900 */
+  --color-marine-800: #155e75; /* cyan-800 */
+  --color-marine-700: #0e7490; /* cyan-700 */
+  --color-marine-600: #0891b2; /* cyan-600 */
+  --color-marine-400: #22d3ee; /* cyan-400 */
+  --color-accent-400: #fb923c; /* orange-400 */
+  --color-accent-500: #f97316; /* orange-500 */
+  --color-sand: #f0f9ff;       /* sky-50 */
+  --color-slate-800: #1e293b;
+  --color-slate-500: #64748b;
+}
+
+@layer base {
+  body {
+    @apply bg-sand text-slate-800 font-sans;
+  }
+}
+
+/* Leaflet Container Correction */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 1.5rem;
+  z-index: 1;
+}
+
+.backdrop-blur-md {
+  backdrop-filter: blur(12px);
+}
